@@ -101,7 +101,6 @@ type Translation = {
     lava:      { tag: string; title: string; sub: string; desc1: string; desc2: string; corner: string }
     clipclap:  { tag: string; title: string; sub: string; desc: string; corner: string }
     medassist: { tag: string; title: string; sub: string; desc: string; corner: string }
-    lavanpark: { tag: string; title: string; sub: string; desc: string; corner: string }
     santa:     { tag: string; title: string; sub: string; desc: string; corner: string }
     homepage:  { tag: string; title: string; sub: string; desc: string; corner: string }
     melo:      { tag: string; title: string; sub: string; desc: string; corner: string }
@@ -159,12 +158,6 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         tag: 'HEH DST · Projet agile IA · 2026', title: 'MedAssist',
         sub: 'FastAPI · React · Gemini API · PostgreSQL · Render · Scrum',
         desc: "Outil de pré-consultation médicale assistée par IA : le patient décrit ses symptômes à un assistant conversationnel et le médecin reçoit une synthèse structurée avant la consultation. Garde-fous stricts (aucun diagnostic, alerte en cas d'urgence), données chiffrées, hébergement UE. Projet Scrum à trois, j'étais Scrum Master du sprint 1.",
-        corner: 'HEH · Mons',
-      },
-      lavanpark: {
-        tag: 'HEH DST · Applications hybrides · 2026', title: 'Lavanpark',
-        sub: 'React Native · Expo · React · Express · TanStack Query',
-        desc: "Application hybride web et mobile pour un parc d'attractions fictif : horaires, attractions, temps d'attente simulés en direct et billets. API REST Express avec cache HTTP (ETags, Cache-Control, 304 Not Modified), frontend React et application mobile Expo partageant la même logique de données.",
         corner: 'HEH · Mons',
       },
       santa: {
@@ -255,12 +248,6 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         desc: "An AI-assisted medical pre-consultation tool: patients describe their symptoms to a conversational assistant, and the doctor gets a structured summary before the appointment. Strict safeguards (no diagnosis, emergency alerts), encrypted data and EU hosting. A three-person Scrum project where I was Scrum Master for sprint 1.",
         corner: 'HEH · Mons',
       },
-      lavanpark: {
-        tag: 'HEH DST · Hybrid Applications · 2026', title: 'Lavanpark',
-        sub: 'React Native · Expo · React · Express · TanStack Query',
-        desc: "A hybrid web and mobile app for a fictional theme park: opening hours, rides, live simulated wait times and tickets. Express REST API with HTTP caching (ETags, Cache-Control, 304 Not Modified), a React web frontend and an Expo mobile app sharing the same data layer.",
-        corner: 'HEH · Mons',
-      },
       santa: {
         tag: 'Personal · 2026', title: 'Secret Santa',
         sub: 'Python · Flask · PostgreSQL · SMTP · WebGL · Vercel',
@@ -347,12 +334,6 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         tag: 'HEH DST · Proyecto ágil IA · 2026', title: 'MedAssist',
         sub: 'FastAPI · React · Gemini API · PostgreSQL · Render · Scrum',
         desc: "Herramienta de preconsulta médica asistida por IA: el paciente describe sus síntomas a un asistente conversacional y el médico recibe un resumen estructurado antes de la consulta. Salvaguardas estrictas (ningún diagnóstico, alerta en caso de urgencia), datos cifrados y alojamiento en la UE. Proyecto Scrum de tres personas, fui Scrum Master del sprint 1.",
-        corner: 'HEH · Mons',
-      },
-      lavanpark: {
-        tag: 'HEH DST · Aplicaciones híbridas · 2026', title: 'Lavanpark',
-        sub: 'React Native · Expo · React · Express · TanStack Query',
-        desc: "Aplicación híbrida web y móvil para un parque de atracciones ficticio: horarios, atracciones, tiempos de espera simulados en directo y entradas. API REST con Express y caché HTTP (ETags, Cache-Control, 304 Not Modified), frontend React y app móvil Expo que comparten la misma capa de datos.",
         corner: 'HEH · Mons',
       },
       santa: {
@@ -614,14 +595,6 @@ export function PortfolioPage() {
                   <a href="https://gr7-med-assist-frontend.onrender.com/" target="_blank" rel="noopener noreferrer" className="pp-project-link">{t.projects.viewProject}</a>
                 </div>
                 <span className="pp-project-corner">{t.projects.medassist.corner}</span>
-              </div>
-
-              <div className="pp-project pp-project--mt">
-                <span className="pp-project-tag">{t.projects.lavanpark.tag}</span>
-                <h2 className="pp-project-title">{t.projects.lavanpark.title}</h2>
-                <p className="pp-project-sub">{t.projects.lavanpark.sub}</p>
-                <p className="pp-project-desc">{t.projects.lavanpark.desc}</p>
-                <span className="pp-project-corner">{t.projects.lavanpark.corner}</span>
               </div>
 
               <div className="pp-project pp-project--mt">
