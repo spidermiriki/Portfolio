@@ -102,6 +102,7 @@ type Translation = {
     clipclap:  { tag: string; title: string; sub: string; desc: string; corner: string }
     medassist: { tag: string; title: string; sub: string; desc: string; corner: string }
     lavanpark: { tag: string; title: string; sub: string; desc: string; corner: string }
+    santa:     { tag: string; title: string; sub: string; desc: string; corner: string }
     homepage:  { tag: string; title: string; sub: string; desc: string; corner: string }
     melo:      { tag: string; title: string; sub: string; desc: string; corner: string }
     videoconf: { tag: string; title: string; sub: string; desc: string; corner: string }
@@ -165,6 +166,12 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         sub: 'React Native · Expo · React · Express · TanStack Query',
         desc: "Application hybride web et mobile pour un parc d'attractions fictif : horaires, attractions, temps d'attente simulés en direct et billets. API REST Express avec cache HTTP (ETags, Cache-Control, 304 Not Modified), frontend React et application mobile Expo partageant la même logique de données.",
         corner: 'HEH · Mons',
+      },
+      santa: {
+        tag: 'Personnel · 2026', title: 'Secret Santa',
+        sub: 'Python · Flask · PostgreSQL · SMTP · WebGL · Vercel',
+        desc: "Site web pour organiser un Secret Santa : l'organisateur crée un groupe sans compte, partage un lien d'invitation et lance le tirage, puis chacun reçoit par email la personne à gâter avec sa wishlist. Tirage sans auto-pioche, résultats cachés même à l'organisateur, fautes de frappe reconnues à l'inscription. Décor de Noël animé en shader WebGL, 27 tests automatisés, PostgreSQL (Neon) en ligne et déploiement continu sur Vercel.",
+        corner: 'Vercel',
       },
       homepage: {
         tag: 'Personnel · 2026', title: 'Homepage',
@@ -254,6 +261,12 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         desc: "A hybrid web and mobile app for a fictional theme park: opening hours, rides, live simulated wait times and tickets. Express REST API with HTTP caching (ETags, Cache-Control, 304 Not Modified), a React web frontend and an Expo mobile app sharing the same data layer.",
         corner: 'HEH · Mons',
       },
+      santa: {
+        tag: 'Personal · 2026', title: 'Secret Santa',
+        sub: 'Python · Flask · PostgreSQL · SMTP · WebGL · Vercel',
+        desc: 'A website to run a Secret Santa: the organizer creates a group without an account, shares an invitation link and starts the draw, then everyone receives by email the person they are buying for, along with their wishlist. No one can draw themselves, results stay hidden even from the organizer, and typos are recognized at sign-up. Animated Christmas scene in a WebGL shader, 27 automated tests, PostgreSQL (Neon) in production and continuous deployment on Vercel.',
+        corner: 'Vercel',
+      },
       homepage: {
         tag: 'Personal · 2026', title: 'Homepage',
         sub: 'React 19 · TypeScript · Vite · Interactive Effects · Cyberpunk',
@@ -279,7 +292,7 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         corner: 'spidermiriki.github.io',
       },
       marine: {
-        tag: 'Personal · 2065 — In progress', title: 'Evolution Marine',
+        tag: 'Personal · 2026 — In progress', title: 'Evolution Marine',
         sub: 'Godot 4 · GDScript · 2D Game · Simulation',
         desc: 'A 2D marine evolution simulation game built in Godot 4. Play as sea creatures and evolve through a dynamic species system. Mobile-optimized, available in two versions (Godot 4.6 and 4.7). Project currently in development.',
         corner: 'Godot Engine',
@@ -341,6 +354,12 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         sub: 'React Native · Expo · React · Express · TanStack Query',
         desc: "Aplicación híbrida web y móvil para un parque de atracciones ficticio: horarios, atracciones, tiempos de espera simulados en directo y entradas. API REST con Express y caché HTTP (ETags, Cache-Control, 304 Not Modified), frontend React y app móvil Expo que comparten la misma capa de datos.",
         corner: 'HEH · Mons',
+      },
+      santa: {
+        tag: 'Personal · 2026', title: 'Secret Santa',
+        sub: 'Python · Flask · PostgreSQL · SMTP · WebGL · Vercel',
+        desc: 'Sitio web para organizar un amigo invisible: el organizador crea un grupo sin cuenta, comparte un enlace de invitación y lanza el sorteo; después, cada uno recibe por email a la persona a la que debe regalar, junto con su lista de deseos. Nadie puede tocarse a sí mismo, los resultados quedan ocultos incluso para el organizador y se detectan las erratas al inscribirse. Decorado navideño animado con un shader WebGL, 27 pruebas automatizadas, PostgreSQL (Neon) en producción y despliegue continuo en Vercel.',
+        corner: 'Vercel',
       },
       homepage: {
         tag: 'Personal · 2026', title: 'Homepage',
@@ -603,6 +622,18 @@ export function PortfolioPage() {
                 <p className="pp-project-sub">{t.projects.lavanpark.sub}</p>
                 <p className="pp-project-desc">{t.projects.lavanpark.desc}</p>
                 <span className="pp-project-corner">{t.projects.lavanpark.corner}</span>
+              </div>
+
+              <div className="pp-project pp-project--mt">
+                <span className="pp-project-tag">{t.projects.santa.tag}</span>
+                <h2 className="pp-project-title">{t.projects.santa.title}</h2>
+                <p className="pp-project-sub">{t.projects.santa.sub}</p>
+                <p className="pp-project-desc">{t.projects.santa.desc}</p>
+                <div className="pp-project-links">
+                  <a href="https://secret-santa-two-ashy.vercel.app/" target="_blank" rel="noopener noreferrer" className="pp-project-link">{t.projects.viewProject}</a>
+                  <a href="https://github.com/spidermiriki/Secret-Santa" target="_blank" rel="noopener noreferrer" className="pp-project-link">GitHub →</a>
+                </div>
+                <span className="pp-project-corner">{t.projects.santa.corner}</span>
               </div>
 
               <div className="pp-project pp-project--mt">
