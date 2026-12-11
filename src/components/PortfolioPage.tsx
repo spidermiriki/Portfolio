@@ -102,6 +102,7 @@ type Translation = {
     clipclap:  { tag: string; title: string; sub: string; desc: string; corner: string }
     medassist: { tag: string; title: string; sub: string; desc: string; corner: string }
     santa:     { tag: string; title: string; sub: string; desc: string; corner: string }
+    blindtest: { tag: string; title: string; sub: string; desc: string; corner: string }
     homepage:  { tag: string; title: string; sub: string; desc: string; corner: string }
     melo:      { tag: string; title: string; sub: string; desc: string; corner: string }
     videoconf: { tag: string; title: string; sub: string; desc: string; corner: string }
@@ -164,6 +165,12 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         tag: 'Personnel · 2026', title: 'Secret Santa',
         sub: 'Python · Flask · PostgreSQL · SMTP · WebGL · Vercel',
         desc: "Site web pour organiser un Secret Santa : l'organisateur crée un groupe sans compte, partage un lien d'invitation et lance le tirage, puis chacun reçoit par email la personne à gâter avec sa wishlist. Tirage sans auto-pioche, résultats cachés même à l'organisateur, fautes de frappe reconnues à l'inscription. Décor de Noël animé en shader WebGL, 27 tests automatisés, PostgreSQL (Neon) en ligne et déploiement continu sur Vercel.",
+        corner: 'Vercel',
+      },
+      blindtest: {
+        tag: 'Personnel · 2026', title: 'Blind Test Melo',
+        sub: 'React · TypeScript · Supabase Realtime · YouTube API · WebGL · Vercel',
+        desc: "Blind test multijoueur en ligne façon salle de cinéma : l'écran de la salle joue l'extrait derrière un rideau, les joueurs répondent depuis leur téléphone en scannant un QR code, en QCM ou en réponse libre tolérante aux fautes de frappe, puis le rideau s'ouvre sur la vidéo. Séries, manche finale doublée, mode équipes, reprise de la partie après un rechargement et limite d'essais contre la triche. Espace admin avec recherche YouTube intégrée et vérification des vidéos, rideau en shader WebGL, 57 tests automatisés.",
         corner: 'Vercel',
       },
       homepage: {
@@ -254,6 +261,12 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         desc: 'A website to run a Secret Santa: the organizer creates a group without an account, shares an invitation link and starts the draw, then everyone receives by email the person they are buying for, along with their wishlist. No one can draw themselves, results stay hidden even from the organizer, and typos are recognized at sign-up. Animated Christmas scene in a WebGL shader, 27 automated tests, PostgreSQL (Neon) in production and continuous deployment on Vercel.',
         corner: 'Vercel',
       },
+      blindtest: {
+        tag: 'Personal · 2026', title: 'Blind Test Melo',
+        sub: 'React · TypeScript · Supabase Realtime · YouTube API · WebGL · Vercel',
+        desc: 'An online multiplayer music quiz styled as a movie theater: the main screen plays the clip behind a closed curtain, players answer from their phones after scanning a QR code, either multiple choice or free text that tolerates typos, then the curtain opens on the video. Answer streaks, a double-points final round, team mode, game recovery after a page reload and a try limit against cheating. Admin area with built-in YouTube search and video checks, WebGL shader curtain, 57 automated tests.',
+        corner: 'Vercel',
+      },
       homepage: {
         tag: 'Personal · 2026', title: 'Homepage',
         sub: 'React 19 · TypeScript · Vite · Interactive Effects · Cyberpunk',
@@ -340,6 +353,12 @@ const TRANSLATIONS: Record<Lang, Translation> = {
         tag: 'Personal · 2026', title: 'Secret Santa',
         sub: 'Python · Flask · PostgreSQL · SMTP · WebGL · Vercel',
         desc: 'Sitio web para organizar un amigo invisible: el organizador crea un grupo sin cuenta, comparte un enlace de invitación y lanza el sorteo; después, cada uno recibe por email a la persona a la que debe regalar, junto con su lista de deseos. Nadie puede tocarse a sí mismo, los resultados quedan ocultos incluso para el organizador y se detectan las erratas al inscribirse. Decorado navideño animado con un shader WebGL, 27 pruebas automatizadas, PostgreSQL (Neon) en producción y despliegue continuo en Vercel.',
+        corner: 'Vercel',
+      },
+      blindtest: {
+        tag: 'Personal · 2026', title: 'Blind Test Melo',
+        sub: 'React · TypeScript · Supabase Realtime · YouTube API · WebGL · Vercel',
+        desc: 'Blind test multijugador en línea al estilo de una sala de cine: la pantalla principal reproduce el fragmento detrás de un telón cerrado, los jugadores responden desde su móvil escaneando un código QR, con opciones múltiples o respuesta libre que tolera erratas, y después el telón se abre sobre el vídeo. Rachas, ronda final con puntos dobles, modo por equipos, recuperación de la partida tras recargar la página y límite de intentos contra las trampas. Zona de administración con búsqueda de YouTube integrada y verificación de vídeos, telón con shader WebGL, 57 pruebas automatizadas.',
         corner: 'Vercel',
       },
       homepage: {
@@ -607,6 +626,18 @@ export function PortfolioPage() {
                   <a href="https://github.com/spidermiriki/Secret-Santa" target="_blank" rel="noopener noreferrer" className="pp-project-link">GitHub →</a>
                 </div>
                 <span className="pp-project-corner">{t.projects.santa.corner}</span>
+              </div>
+
+              <div className="pp-project pp-project--mt">
+                <span className="pp-project-tag">{t.projects.blindtest.tag}</span>
+                <h2 className="pp-project-title">{t.projects.blindtest.title}</h2>
+                <p className="pp-project-sub">{t.projects.blindtest.sub}</p>
+                <p className="pp-project-desc">{t.projects.blindtest.desc}</p>
+                <div className="pp-project-links">
+                  <a href="https://blind-test-melo.vercel.app/" target="_blank" rel="noopener noreferrer" className="pp-project-link">{t.projects.viewProject}</a>
+                  <a href="https://github.com/spidermiriki/Blind-Test-Melo" target="_blank" rel="noopener noreferrer" className="pp-project-link">GitHub →</a>
+                </div>
+                <span className="pp-project-corner">{t.projects.blindtest.corner}</span>
               </div>
 
               <div className="pp-project pp-project--mt">
